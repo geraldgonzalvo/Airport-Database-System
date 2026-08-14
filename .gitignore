@@ -1,0 +1,17 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor settings
+.vscode/
+.idea/
+
+# Environment / Secret Files (Crucial for privacy!)
+.env
+*.env
+config.ini
+db_passwords.txt
+
+# Large SQL Dumps or Temp Files (if you ever generate huge temp logs)
+*.log
+*.tmp
